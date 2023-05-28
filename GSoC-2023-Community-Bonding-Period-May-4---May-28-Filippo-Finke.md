@@ -1,4 +1,4 @@
-# Community Bonding Period Report
+# Community Bonding Period Report May 4 - May 28
 
 During the Community Bonding period of Google Summer of Code (GSoC), I have been actively preparing for the project and establishing a strong foundation for a successful collaboration. In this report, I will outline the tasks I have completed and the progress made thus far.
 
