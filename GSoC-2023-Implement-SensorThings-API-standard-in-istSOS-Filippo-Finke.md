@@ -1,3 +1,6 @@
+## Weekly Reports
+- [[GSoC 2023 Community Bonding Period May 4 May 28 Filippo Finke]]
+
 ## 1\. Contact details
 
 - Name and surname: Filippo Finke
