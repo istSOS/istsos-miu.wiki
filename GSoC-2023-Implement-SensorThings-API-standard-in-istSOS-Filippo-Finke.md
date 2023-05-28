@@ -1,5 +1,7 @@
-## Weekly Reports
+# Weekly Reports
 - [[Community Bonding Period May 4 - May 28 | GSoC-2023-Community-Bonding-Period-May-4---May-28-Filippo-Finke]]
+
+# Proposal
 
 ## 1\. Contact details
 
