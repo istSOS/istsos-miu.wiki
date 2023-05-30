@@ -11,7 +11,7 @@ Following is my report of the Community Bonding period(May 4- May 28) for IstSOS
 * Attended Google GSoC 2023 contributor summit.
 * Cloned the project repository and was able to successfully run on the local system after debugging the issues with mentors help.
 * Read the Sensor Things API  OGC document.
-* Started learning the required software stack for the project.
+* Started learning the required software stack(FastAPI, POSTGREST, POSTGRESQL) required for the project.
 
 ## Plan to do the next week:
 * Communicate with my mentors and teammates to discuss the project plan and divide tasks. I will also be working on the project setup and start coding.
