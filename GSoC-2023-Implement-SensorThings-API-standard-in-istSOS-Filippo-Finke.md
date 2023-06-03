@@ -1,5 +1,6 @@
 # Weekly Reports
 - [[Community Bonding Period May 4 - May 28 | GSoC-2023-Community-Bonding-Period-May-4---May-28-Filippo-Finke]]
+- [[Coding Period - First Week Report May 29 - June 4 | Coding Period - First Week Report May 29 - June 4]]
 
 # Proposal
 
