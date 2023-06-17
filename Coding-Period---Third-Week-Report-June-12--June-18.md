@@ -1,4 +1,4 @@
-# Coding Period - Third Week Report (June 12 - June 18)
+# Coding Period - Third Week Report June 12 - June 18
 
 ## Overview
 
