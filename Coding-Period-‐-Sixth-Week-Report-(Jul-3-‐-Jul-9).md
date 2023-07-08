@@ -1,14 +1,3 @@
----
-title: Coding Period - Sixth Week Report
-author: Filippo Finke
-date: 2023-07-08
-draft: false
-tags:
-  - Google Summer of Code 2023
-  - Open Source
-  - OSGeo
----
-
 # Coding Period - Sixth Week Report (Jul 3 - Jul 9)
 
 ## Overview
