@@ -6,6 +6,7 @@
 - [[Coding Period - Fourth Week Report June 19 - June 25 | https://github.com/istSOS/istsos-miu/wiki/Coding-Period--Fourth-Week-Report-June-19---June-25]]
 - [[Coding Period - Fifth Week Report June 25 - Jul 2 | https://github.com/istSOS/istsos-miu/wiki/Coding-Period---Fifth-Week-Report-(June-25---Jul-2)]]
 - [Coding Period ‐ Sixth Week Report Jul 3 ‐ Jul 9](https://github.com/istSOS/istsos-miu/wiki/Coding-Period-%E2%80%90-Sixth-Week-Report-(Jul-3-%E2%80%90-Jul-9))
+- [Coding Period ‐ Seventh Week Report Jul 10 ‐ Jul 16](https://github.com/istSOS/istsos-miu/wiki/Coding-Period-%E2%80%90-Seventh-Week-Report-Jul-10-%E2%80%90-Jul-16)
 
 # Proposal
 
