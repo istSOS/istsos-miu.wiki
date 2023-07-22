@@ -2,11 +2,12 @@
 - [[Community Bonding Period May 4 - May 28 | GSoC-2023-Community-Bonding-Period-May-4---May-28-Filippo-Finke]]
 - [[Coding Period - First Week Report May 29 - June 4 | Coding Period - First Week Report May 29 - June 4]]
 - [[Coding Period - Second Week Report June 5 - June 11 | Coding Period - Second Week Report June 5 - June 11]]
-- [[Coding Period - Second Third Report June 12 - June 18 |https://github.com/istSOS/istsos-miu/wiki/Coding-Period---Third-Week-Report-June-12--June-18]]
+- [[Coding Period - Third Week Report June 12 - June 18 |https://github.com/istSOS/istsos-miu/wiki/Coding-Period---Third-Week-Report-June-12--June-18]]
 - [[Coding Period - Fourth Week Report June 19 - June 25 | https://github.com/istSOS/istsos-miu/wiki/Coding-Period--Fourth-Week-Report-June-19---June-25]]
 - [[Coding Period - Fifth Week Report June 25 - Jul 2 | https://github.com/istSOS/istsos-miu/wiki/Coding-Period---Fifth-Week-Report-(June-25---Jul-2)]]
 - [Coding Period ‐ Sixth Week Report Jul 3 ‐ Jul 9](https://github.com/istSOS/istsos-miu/wiki/Coding-Period-%E2%80%90-Sixth-Week-Report-(Jul-3-%E2%80%90-Jul-9))
 - [Coding Period ‐ Seventh Week Report Jul 10 ‐ Jul 16](https://github.com/istSOS/istsos-miu/wiki/Coding-Period-%E2%80%90-Seventh-Week-Report-Jul-10-%E2%80%90-Jul-16)
+- [Coding Period ‐ Eighth Week Report Jul 17 ‐ Jul 23](https://github.com/istSOS/istsos-miu/wiki/Coding-Period-%E2%80%90-Eighth-Week-Report-Jul-17-%E2%80%90-Jul-23)
 
 # Proposal
 
