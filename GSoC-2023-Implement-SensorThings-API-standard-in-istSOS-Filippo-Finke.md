@@ -9,6 +9,7 @@
 - [Coding Period ‐ Seventh Week Report Jul 10 ‐ Jul 16](https://github.com/istSOS/istsos-miu/wiki/Coding-Period-%E2%80%90-Seventh-Week-Report-Jul-10-%E2%80%90-Jul-16)
 - [Coding Period ‐ Eighth Week Report Jul 17 ‐ Jul 23](https://github.com/istSOS/istsos-miu/wiki/Coding-Period-%E2%80%90-Eighth-Week-Report-Jul-17-%E2%80%90-Jul-23)
 - [Coding Period ‐ Ninth Week Report Jul 24 ‐ Jul 30](https://github.com/istSOS/istsos-miu/wiki/Coding-Period-%E2%80%90-Ninth-Week-Report-Jul-24-%E2%80%90-Jul-30)
+- [Coding Period ‐ Tenth Week Report Jul 31 ‐ Aug 6](https://github.com/istSOS/istsos-miu/wiki/Coding-Period-%E2%80%90-Tenth-Week-Report-Jul-31-%E2%80%90-Aug-6)
 
 # Proposal
 
