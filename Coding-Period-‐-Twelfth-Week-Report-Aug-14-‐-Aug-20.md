@@ -1,4 +1,4 @@
-# Coding Period - Twelfth Week Report (Jul 14 - Aug 20)
+# Coding Period - Twelfth Week Report (Aug 14 - Aug 20)
 
 ## Overview
 
