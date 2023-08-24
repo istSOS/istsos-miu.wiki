@@ -18,5 +18,6 @@
 - No
 
 
-[1] https://github.com/SaailN/istsos-miu/tree/traveltime </br>
-[2] https://github.com/istSOS/istsos-miu/pull/17
+https://github.com/SaailN/istsos-miu/tree/traveltime 
+
+https://github.com/istSOS/istsos-miu/pull/17
