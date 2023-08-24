@@ -7,18 +7,17 @@
 
 
 
-What did I plan to do next week?
+## What did I plan to do next week?
 
 - Start implementing time travel functions on data.
 - Finalizing the data models that can be applied for observation type.
 
 
-Am I blocked on anything?
+## Am I blocked on anything?
 
     No
 
 
-Best Regards,
-Saail Narvekar
+
 
 [1] https://github.com/SaailN/istsos-miu/tree/traveltime
