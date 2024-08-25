@@ -20,9 +20,12 @@ To develop the metadata, I worked on parsing the responses for the generation of
 
 ## Extraction of metadata
 I have implemented the **stacfromsta** module for the generation of metadata for a given STA project URL. We adopt the following mapping, as shown below:
+
 ![STAC and STA mapping](https://drive.google.com/uc?id=13z3hLLXFiWxRgUkpYM9Qo2yj56sPR2F6)
 
+
 The process flow of work is also shown:
+
 ![Process workflow](https://drive.google.com/uc?id=19St6_puGj3ZO515pFXDtd0pXcxCT4XSE)
 
 The module generates the catalog, collection, and item JSONs, depending on the requests by the user to generate for all things or specific things.
