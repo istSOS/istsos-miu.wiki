@@ -31,7 +31,7 @@ The process flow of work is also shown:
 The module generates the catalog, collection, and item JSONs, depending on the requests by the user to generate for all things or specific things.
 
 ## Data querying and visualization
-To query the data and visualise it, we use eoAPI with very minor modifications. It supports the searching of STAC metadata based on stac-fastapi, pgstac and visualisation using StacBrowser.
+To query the data and visualise it, we use [eoAPI](https://github.com/developmentseed/eoAPI) with very minor modifications. It supports the searching of STAC metadata based on stac-fastapi, pgstac and visualisation using StacBrowser.
 
 
 ## The current state of the project
