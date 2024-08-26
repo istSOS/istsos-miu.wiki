@@ -39,9 +39,9 @@ To query the data and visualise it, we use [eoAPI](https://github.com/developmen
 The objective of the project was to add support for STAC(SpatioTemporal Asset Catalog) to istSOS-miu, and serve it to search and visualise the metadata that has been achieved.  
 
 ## Code Repository
-[https://github.com/cOsprey/istsos-miu-stac](https://github.com/cOsprey/istsos-miu-stac)
 
-
+The developed and merged code can be found here on the project repository -
+[https://github.com/istSOS/istSOS4-STAC](https://github.com/istSOS/istSOS4-STAC)
  
 ## Pending work
 
@@ -105,7 +105,4 @@ I am also grateful to the OSGeo Foundation for giving me the chance to work on t
 * Browser showing item and assets
 
     ![Browser item example](https://drive.google.com/uc?id=1UAcPSOP7bTXHAoFS13_xDA_mzLghW8n4)
-
-
-
 
