@@ -65,12 +65,14 @@ I am also grateful to the OSGeo Foundation for giving me the chance to work on t
 ## Other useful links
 
 - [Project Proposal](https://summerofcode.withgoogle.com/programs/2024/projects/z1NoWrga)
-- [Project Repository](https://github.com/istSOS/istsos-miu)
-- [Project Wiki](https://github.com/istSOS/istsos-miu/wiki)
+- [Project Repository](https://github.com/istSOS/istSOS4-STAC)
+- [Project Wiki](https://github.com/istSOS/istSOS4-STAC/wiki)
+- [istSOS-miu Wiki](https://github.com/istSOS/istsos-miu/wiki)
 - [OSGeo GSoC 2024](https://wiki.osgeo.org/wiki/Google_Summer_of_Code_2024_Accepted)
 - [STAC and STA mapping](https://drive.google.com/file/d/13z3hLLXFiWxRgUkpYM9Qo2yj56sPR2F6/view?usp=sharing)
 - [Process workflow](https://drive.google.com/file/d/19St6_puGj3ZO515pFXDtd0pXcxCT4XSE/view?usp=drive_link)
-- [Code Repository](https://github.com/cOsprey/istsos-miu-stac)
+- [Code Commits](https://github.com/istSOS/istSOS4-STAC/commits/main/)
+- [Images folder](https://drive.google.com/drive/folders/1FCGN-4yWkwAn-ycAsJERAF7iqtktyy5P?usp=sharing)
 
 ## Images
 
@@ -105,4 +107,7 @@ I am also grateful to the OSGeo Foundation for giving me the chance to work on t
 * Browser showing item and assets
 
     ![Browser item example](https://drive.google.com/uc?id=1UAcPSOP7bTXHAoFS13_xDA_mzLghW8n4)
+
+
+
 
