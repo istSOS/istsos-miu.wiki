@@ -74,29 +74,38 @@ I am also grateful to the OSGeo Foundation for giving me the chance to work on t
 
 ## Images
 
-* ![API page showing collections](https://drive.google.com/uc?id=11IIUVQXQoLP2F9AjwVXNsQY4GWHjBlMB)
 * Image showing collection
 
-* ![API showing items](https://drive.google.com/uc?id=1YAwlcBGgMfmjOZUFP0_8dlRo6ULtYV9j)
-* Items existing in collection
+    ![API page showing collections](https://drive.google.com/uc?id=11IIUVQXQoLP2F9AjwVXNsQY4GWHjBlMB)
 
-* ![API query example 1](https://drive.google.com/uc?id=1yCukfnvWdS96Y99QqkJpS51D7--MjJWI)
+* Items existing in collection
+  
+    ![API showing items](https://drive.google.com/uc?id=1YAwlcBGgMfmjOZUFP0_8dlRo6ULtYV9j)
+
 * Querying the API
 
-* ![API query response 1](https://drive.google.com/uc?id=1tfPIWBpLVSBlhRH8yqvAMDOb12nMJ-nJ)
+    ![API query example 1](https://drive.google.com/uc?id=1yCukfnvWdS96Y99QqkJpS51D7--MjJWI)
+
 * Response of the API
 
-* ![Browser showing collection and items on Map](https://drive.google.com/uc?id=14kOZa9VjV2VLjqSw9Fay2OxYxMXr0ZdC)
+    ![API query response 1](https://drive.google.com/uc?id=1tfPIWBpLVSBlhRH8yqvAMDOb12nMJ-nJ)
+
 * Browser showing the UI 
 
-* ![Broswer filter example](https://drive.google.com/uc?id=1GcIpq3VsO_5PwYD6pXBLeLGG8iHwAlJF)
+  ![Browser showing collection and items on Map](https://drive.google.com/uc?id=14kOZa9VjV2VLjqSw9Fay2OxYxMXr0ZdC)
+
 * Browser filter example 
 
-* ![Browser Filter response](https://drive.google.com/uc?id=1TJBRwKUiWTsiHR9IlP9cnWQef8TGUouf)
+    ![Broswer filter example](https://drive.google.com/uc?id=1GcIpq3VsO_5PwYD6pXBLeLGG8iHwAlJF)
+
 * Browser filter response example
 
-* ![Browser item example](https://drive.google.com/uc?id=1UAcPSOP7bTXHAoFS13_xDA_mzLghW8n4)
+    ![Browser Filter response](https://drive.google.com/uc?id=1TJBRwKUiWTsiHR9IlP9cnWQef8TGUouf)
+
 * Browser showing item and assets
+
+    ![Browser item example](https://drive.google.com/uc?id=1UAcPSOP7bTXHAoFS13_xDA_mzLghW8n4)
+
 
 
 
