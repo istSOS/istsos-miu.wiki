@@ -68,5 +68,8 @@ I am also grateful to the OSGeo Foundation for giving me the chance to work on t
 - [Project Repository](https://github.com/istSOS/istsos-miu)
 - [Project Wiki](https://github.com/istSOS/istsos-miu/wiki)
 - [OSGeo GSoC 2024](https://wiki.osgeo.org/wiki/Google_Summer_of_Code_2024_Accepted)
+- [STAC and STA mapping](https://drive.google.com/file/d/13z3hLLXFiWxRgUkpYM9Qo2yj56sPR2F6/view?usp=sharing)
+- [Process workflow](https://drive.google.com/file/d/19St6_puGj3ZO515pFXDtd0pXcxCT4XSE/view?usp=drive_link)
+- [https://github.com/cOsprey/istsos-miu-stac](https://github.com/cOsprey/istsos-miu-stac)
 
 
